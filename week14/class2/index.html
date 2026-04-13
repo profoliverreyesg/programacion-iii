@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Hola Mundo!</h1>
+    <input type="number" id="x" placeholder="x">
+    <h2> + </h2>
+    <input type="number" id="y" placeholder="y">
+    <button id="multiplyButton">Sumar</button>
+
+    <h2>Resultado:</h2>
+    <h3 id="result"></h3>
+</body>
+
+<script>
+    function add() {
+        let x = parseInt(document.getElementById("x").value);
+        let y = parseInt(document.getElementById("y").value);
+        const z = x + y;
+        document.getElementById("result").innerText = z;
+    }
+    document.getElementById("multiplyButton").addEventListener("click", add);
+
+</script>
+
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>¡Hola Mundo!</h1>
+    <h2>Variable 1: <span id="variable1"></span> </h2>
+
+    <h2>Variable 2: <span id="variable2"></span> </h2>
+
+    <h2>Variable 3: <span id="variable3"></span> </h2>
+
+    <input type="number" name="n1" id="a" placeholder="a">
+    <input type="number" name="n2" id="b" placeholder="b">
+    <h2>Resultado: <span id="result"></span></h2>
+    <button id="sumar">Sumar</button>
+</body>
+
+<script>
+    let variable1 = 1
+    let variable2 = 2
+    let variable3 = variable1 + variable2
+
+    document.getElementById("variable1").innerText = variable1
+    document.getElementById("variable2").innerText = variable2
+    document.getElementById("variable3").innerText = variable3
+
+    document.getElementById("sumar").onclick = function() {
+        let a = parseFloat(document.getElementById("a").value) || 0
+        let b = parseFloat(document.getElementById("b").value) || 0
+        const result = a + b
+        document.getElementById("result").innerText = result
+    }
+</script>
+</html>
